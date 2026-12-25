@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<bean id="answer1" class="com.constructor.injection.Answer">
+		<constructor-arg value="1"></constructor-arg>
+		<constructor-arg value="Python is a programming language"></constructor-arg>
+		<constructor-arg value="by John"></constructor-arg>
+	</bean>
+
+	<bean id="answer2" class="com.constructor.injection.Answer">
+		<constructor-arg value="2"></constructor-arg>
+		<constructor-arg value="Python is a Platform"></constructor-arg>
+		<constructor-arg value="by Ravi"></constructor-arg>
+	</bean>
+
+</beans>

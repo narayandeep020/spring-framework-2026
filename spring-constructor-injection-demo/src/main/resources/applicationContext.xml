@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- Import dependent object configuration -->
+	<import resource="dependentObjConfig.xml" />
+
+	<!-- Import question-list<string> configuration -->
+	<import resource="beanConfig/question-list-string.xml" />
+
+	<!-- Import question-list<Answer> configuration -->
+	<import resource="beanConfig/question-list-class.xml" />
+
+	<!-- Import answer-bean.xml configuration -->
+	<import resource="beanConfig/answer-bean.xml" />
+
+	<!-- Import question-map<String, String> configuration -->
+	<import resource="beanConfig/question-map-string.xml" />
+
+	<!-- Import question-map<AnswerMap, UserMap> configuration -->
+	<import resource="beanConfig/question-map-class.xml" />
+
+	<!-- Import answermap-bean.xml configuration -->
+	<import resource="beanConfig/answermap-bean.xml" />
+
+	<!-- Import usermap-bean.xml configuration -->
+	<import resource="beanConfig/usermap-bean.xml" />
+</beans>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="questionMap2"
+		class="com.constructor.injection.QuestionMapClass">
+		<constructor-arg value="104"></constructor-arg>
+		<constructor-arg value="What is Java?"></constructor-arg>
+		<constructor-arg>
+			<map>
+				<entry key-ref="answerMap1" value-ref="user1"></entry>
+				<entry key-ref="answerMap2" value-ref="user2"></entry>
+			</map>
+		</constructor-arg>
+	</bean>
+</beans>

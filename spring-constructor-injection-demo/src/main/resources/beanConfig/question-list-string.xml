@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- Constructor : Question(int id, String name, List<String> answers) -->
+	<bean id="questionList1"
+		class="com.constructor.injection.QuestionListString">
+		<constructor-arg index="1" value="What is java?"></constructor-arg>
+		<constructor-arg index="0" value="101"></constructor-arg>
+		<constructor-arg index="2">
+			<list>
+				<value>Java is a programming language</value>
+				<value>Java is a Platform independent</value>
+				<value>Java is an Island of Indonasia</value>
+			</list>
+		</constructor-arg>
+	</bean>
+
+
+</beans>

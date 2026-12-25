@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!--Constructor:1 Employee() -->
+	<bean id="empBean1" class="com.dependent_obj.Employee"></bean>
+
+	<!--Constructor:2 Employee(int id) -->
+	<bean id="empBean2" class="com.dependent_obj.Employee">
+		<constructor-arg index="0" value="201" type="int"></constructor-arg>
+	</bean>
+
+	<!--Constructor:3 Employee(String name) -->
+	<bean id="empBean3" class="com.dependent_obj.Employee">
+		<constructor-arg index="0" value="Abhay" type="String"></constructor-arg>
+	</bean>
+
+	<!--Constructor:4 Employee(int id, String name) -->
+	<bean id="empBean4" class="com.dependent_obj.Employee">
+		<constructor-arg index="0" value="101" type="int"></constructor-arg>
+		<constructor-arg index="1" value="Akash" type="String"></constructor-arg>
+	</bean>
+
+	<!--Constructor:5 Employee(int id, String name, Address address) -->
+	<bean id="empBean5" class="com.dependent_obj.Employee">
+		<constructor-arg index="0" value="102" type="int"></constructor-arg>
+		<constructor-arg index="1" value="Deva" type="String"></constructor-arg>
+		<constructor-arg index="2" ref="addressBean"></constructor-arg>
+	</bean>
+
+	<!-- Address Bean -->
+	<bean id="addressBean" class="com.dependent_obj.Address">
+		<constructor-arg index="0" value="Katni" type="String"></constructor-arg>
+		<constructor-arg index="1" value="MP" type="String"></constructor-arg>
+		<constructor-arg index="2" value="India" type="String"></constructor-arg>
+	</bean>
+
+	<!--Constructor:6 Employee(Customer customer) -->
+	<bean id="empBean6" class="com.dependent_obj.Employee">
+		<constructor-arg index="0" ref="customerBean"></constructor-arg>
+	</bean>
+
+	<!-- Customer Bean -->
+	<bean id="customerBean" class="com.dependent_obj.Customer">
+		<constructor-arg index="0" value="40" type="int"></constructor-arg>
+		<constructor-arg index="1" value="Antim" type="String"></constructor-arg>
+	</bean>
+
+</beans>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<bean id="questionMap1"
+		class="com.constructor.injection.QuestionMapString">
+		<constructor-arg value="103"></constructor-arg>
+		<constructor-arg value="What is jlink in Java 9?"></constructor-arg>
+		<constructor-arg>
+			<map>
+				<entry key="jlink is a Java 9 command-line tool,"
+					value="Ajay Kumar"></entry>
+				<entry key="Create customized Java runtime,"
+					value="John Smith"></entry>
+				<entry key="Linking application modules," value="Raj Kumar"></entry>
+			</map>
+		</constructor-arg>
+	</bean>
+
+
+
+</beans>

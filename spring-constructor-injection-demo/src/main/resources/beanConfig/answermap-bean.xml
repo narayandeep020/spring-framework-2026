@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="answerMap1" class="com.constructor.injection.AnswerMap">
+		<constructor-arg value="1"></constructor-arg>
+		<constructor-arg
+			value="Java is a Programming Language"></constructor-arg>
+		<constructor-arg value="12/12/2001"></constructor-arg>
+	</bean>
+	<bean id="answerMap2" class="com.constructor.injection.AnswerMap">
+		<constructor-arg value="2"></constructor-arg>
+		<constructor-arg value="Java is a Platform"></constructor-arg>
+		<constructor-arg value="12/12/2003"></constructor-arg>
+	</bean>
+</beans>
