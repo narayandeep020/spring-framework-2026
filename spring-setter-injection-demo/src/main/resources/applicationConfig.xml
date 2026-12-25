@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<import resource="beanConfig/employee-bean.xml" />
+
+	<import resource="beanConfig/address-bean.xml" />
+
+	<import resource="beanConfig/question-with-collection.xml" />
+
+	<import resource="beanConfig/question-with-collection2.xml" />
+
+	<import resource="beanConfig/answer-bean.xml" />
+
+	<import resource="beanConfig/question-with-map.xml" />
+
+	<import resource="beanConfig/question-with-map2.xml" />
+
+	<import resource="beanConfig/answer-map.xml" />
+
+	<import resource="beanConfig/user-bean.xml" />
+
+</beans>

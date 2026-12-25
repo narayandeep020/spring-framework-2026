@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="answer3" class="com.setter.injection.AnswerMap">
+		<property name="id" value="1"></property>
+		<property name="answer"
+			value="Java is a Programming Language"></property>
+		<property name="postedDate" value="12/12/2001"></property>
+	</bean>
+	<bean id="answer4" class="com.setter.injection.AnswerMap">
+		<property name="id" value="2"></property>
+		<property name="answer" value="Java is a Platform"></property>
+		<property name="postedDate" value="12/12/2003"></property>
+	</bean>
+
+</beans>
