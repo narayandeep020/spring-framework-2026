@@ -16,7 +16,7 @@ Spring is a comprehensive framework that simplifies Java application development
 
 **Integration Support:** Works with Hibernate, JPA, JMS, Quartz, and more. 
 
-###Spring Architecture (Major Modules)
+### Spring Architecture (Major Modules)
 
 **Core Container:** IoC, DI, bean lifecycle management.
 
