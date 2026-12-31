@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="addrId1" class="com.autowire.xmldemo.Address">
+		<property name="houseno" value="100"></property>
+		<property name="city" value="Pune"></property>
+		<property name="pincode" value="789456"></property>
+	</bean>
+
+	<bean id="addrId2" class="com.autowire.xmldemo.Address"
+		autowire-candidate="false">
+		<property name="houseno" value="200"></property>
+		<property name="city" value="Mumbai"></property>
+		<property name="pincode" value="765987"></property>
+	</bean>
+
+	<!-- byType auto-wire injection -->
+	<bean id="stdId" class="com.autowire.xmldemo.Student"
+		autowire="byType">
+		<property name="rollno" value="101"></property>
+		<property name="name" value="Sonal"></property>
+
+	</bean>
+
+</beans>
+

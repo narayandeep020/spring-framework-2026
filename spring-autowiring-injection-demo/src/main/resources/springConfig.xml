@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:p="http://www.springframework.org/schema/p"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="engineBean" class="com.autowire.xmldemo.Engine">
+		<constructor-arg name="brand" value="Mercury-Marine" />
+		<constructor-arg name="modal" value="2026" />
+	</bean>
+
+	<!-- constructor auto-wire injection -->
+	<bean id="boatBean" class="com.autowire.xmldemo.Boat"
+		autowire="constructor">
+		<constructor-arg name="boatType" value="Yacht"></constructor-arg>
+		<constructor-arg name="price" value="18999"></constructor-arg>
+	</bean>
+
+</beans>
+
